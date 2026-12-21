@@ -19,7 +19,7 @@
 
     <properties>
         <java.version>21</java.version>
-        <springdoc.version>2.10.0</springdoc.version>
+        <springdoc.version>2.10.2</springdoc.version>
         <resilience4j.version>2.4.0</resilience4j.version>
         <bucket4j.version>8.23.0</bucket4j.version>
         <!-- CVE-2026-55276, -65182, -65637, -65905, -68525 (Trivy); remove when Spring Boot ships it -->
@@ -270,7 +270,7 @@
                     <plugin>
                         <groupId>org.owasp</groupId>
                         <artifactId>dependency-check-maven</artifactId>
-                        <version>13.0.0</version>
+                        <version>13.1.0</version>
                         <configuration>
                             <nvdApiKeyEnvironmentVariable>NVD_API_KEY</nvdApiKeyEnvironmentVariable>
                             <failBuildOnCVSS>7</failBuildOnCVSS>
